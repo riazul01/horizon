@@ -1,0 +1,41 @@
+import { Suspense, lazy } from "react";
+import { Outlet, createBrowserRouter } from "react-router";
+import { rootPaths } from "./paths";
+
+const App = lazy(() => import("App"));
+const Dashboard = lazy(() => import("pages/Dashboard"));
+
+const router = createBrowserRouter(
+  [
+    {
+      element: (
+        <Suspense fallback={<h1>Loading...</h1>}>
+          <App />
+        </Suspense>
+      ),
+      children: [
+        {
+          path: rootPaths.root,
+          element: (
+            <Suspense fallback={<h1>Loading...</h1>}>
+              <Outlet />
+            </Suspense>
+          ),
+          children: [
+            {
+              index: true,
+              element: <Dashboard />,
+            },
+          ],
+        },
+        {
+          path: "*",
+          element: <h1>404 - Page not found!</h1>,
+        },
+      ],
+    },
+  ],
+  { basename: "/horizon" },
+);
+
+export default router;
