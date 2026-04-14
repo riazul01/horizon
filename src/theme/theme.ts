@@ -11,6 +11,26 @@ import Toolbar from './components/button/Toolbar';
 import Stack from './components/layout/Stack';
 import Paper from './components/surface/Paper';
 
+import AppBar from './components/navigation/AppBar';
+import Drawer from './components/navigation/Drawer';
+import Link from './components/navigation/Link';
+
+import List from './components/list/List';
+import ListItemButton from './components/list/ListItemButton';
+import ListItemIcon from './components/list/ListItemIcon';
+import ListItemText from './components/list/ListItemText';
+import Collapse from './components/list/Collapse';
+import MenuItem from './components/list/MenuItem';
+
+import Checkbox from './components/input/Checkbox';
+import InputBase from './components/input/InputBase';
+import FilledInput from './components/input/FilledInput';
+import FormControlLabel from './components/input/FormControlLabel';
+import InputAdornment from './components/input/InputAdornment';
+import OutlinedInput from './components/input/OutlinedInput';
+import InputLabel from './components/input/InputLabel';
+import Select from './components/input/Select';
+
 import CssBaseline from './components/utils/CssBaseline';
 
 export const theme = createTheme({
@@ -39,6 +59,26 @@ export const theme = createTheme({
 
     MuiStack: Stack,
     MuiPaper: Paper,
+
+    MuiAppBar: AppBar,
+    MuiDrawer: Drawer,
+    MuiLink: Link,
+
+    MuiCollapse: Collapse,
+    MuiList: List,
+    MuiListItemButton: ListItemButton,
+    MuiListItemIcon: ListItemIcon,
+    MuiListItemText: ListItemText,
+    MuiMenuItem: MenuItem,
+    MuiInputLabel: InputLabel,
+
+    MuiCheckbox: Checkbox,
+    MuiInputBase: InputBase,
+    MuiFilledInput: FilledInput,
+    MuiFormControlLabel: FormControlLabel,
+    MuiInputAdornment: InputAdornment,
+    MuiOutlinedInput: OutlinedInput,
+    MuiSelect: Select,
     
     MuiCssBaseline: CssBaseline,
   },
