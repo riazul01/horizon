@@ -31,6 +31,17 @@ import OutlinedInput from './components/input/OutlinedInput';
 import InputLabel from './components/input/InputLabel';
 import Select from './components/input/Select';
 
+import Card from './components/card/Card';
+import CardMedia from './components/card/CardMedia';
+import CardContent from './components/card/CardContent';
+
+import Avatar from './components/data-display/Avatar';
+import AvatarGroup from './components/data-display/AvatarGroup';
+import Chip from './components/data-display/Chip';
+import Badge from './components/data-display/Badge';
+import Divider from './components/data-display/Divider';
+
+import PaginationItem from './components/pagination/PaginationItem';
 import CssBaseline from './components/utils/CssBaseline';
 
 export const theme = createTheme({
@@ -79,6 +90,18 @@ export const theme = createTheme({
     MuiInputAdornment: InputAdornment,
     MuiOutlinedInput: OutlinedInput,
     MuiSelect: Select,
+
+    MuiCard: Card,
+    MuiCardMedia: CardMedia,
+    MuiCardContent: CardContent,
+
+    MuiAvatar: Avatar,
+    MuiAvatarGroup: AvatarGroup,
+    MuiChip: Chip,
+    MuiBadge: Badge,
+    MuiDivider: Divider,
+
+    MuiPaginationItem: PaginationItem,
     
     MuiCssBaseline: CssBaseline,
   },
