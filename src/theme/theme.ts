@@ -1,3 +1,5 @@
+import type {} from '@mui/x-data-grid/themeAugmentation';
+import type {} from '@mui/x-date-pickers/themeAugmentation';
 import { createTheme } from '@mui/material';
 import palette from './palette';
 import typography from './typography';
@@ -40,8 +42,13 @@ import AvatarGroup from './components/data-display/AvatarGroup';
 import Chip from './components/data-display/Chip';
 import Badge from './components/data-display/Badge';
 import Divider from './components/data-display/Divider';
-
 import PaginationItem from './components/pagination/PaginationItem';
+
+import DataGrid from './components/data-grid/DataGrid';
+import DateCalendar from './components/date-picker/DateCalendar';
+import YearCalendar from './components/date-picker/YearCalendar';
+import MonthCalendar from './components/date-picker/MonthCalendar';
+
 import CssBaseline from './components/utils/CssBaseline';
 
 export const theme = createTheme({
@@ -102,6 +109,12 @@ export const theme = createTheme({
     MuiDivider: Divider,
 
     MuiPaginationItem: PaginationItem,
+
+    MuiDataGrid: DataGrid,
+
+    MuiDateCalendar: DateCalendar,
+    MuiMonthCalendar: MonthCalendar,
+    MuiYearCalendar: YearCalendar,
     
     MuiCssBaseline: CssBaseline,
   },
