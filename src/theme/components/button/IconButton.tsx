@@ -4,7 +4,7 @@ const IconButton: Components<Omit<Theme, "components">>["MuiIconButton"] = {
   styleOverrides: {
     root: ({ theme }) => ({
       color: theme.palette.text.primary,
-      backgroundColor: theme.palette.info.darker,
+      backgroundColor: theme.palette.grey[400],
       marginLeft: 0,
     }),
     sizeLarge: ({ theme }) => ({

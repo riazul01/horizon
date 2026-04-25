@@ -5,9 +5,9 @@ const InputBase: Components<Omit<Theme, "components">>["MuiInputBase"] = {
     root: ({ theme }) => ({
       border: 1,
       borderStyle: "solid",
-      borderColor: theme.palette.info.main,
+      borderColor: theme.palette.grey[200],
       borderRadius: theme.shape.borderRadius,
-      backgroundColor: `${theme.palette.info.lighter} !important`,
+      backgroundColor: `${theme.palette.common.white} !important`,
       fontSize: theme.typography.subtitle2.fontSize,
       color: theme.palette.text.secondary,
       padding: theme.spacing(1.45, 2),

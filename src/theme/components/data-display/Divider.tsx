@@ -6,7 +6,7 @@ const Divider: Components<Omit<Theme, "components">>["MuiDivider"] = {
       height: 2,
       alignItems: "center",
       backgroundColor: "transparent",
-      borderColor: theme.palette.info.main,
+      borderColor: theme.palette.grey[200],
 
       "&.MuiDivider-withChildren": {
         height: "0 !important",
@@ -15,10 +15,10 @@ const Divider: Components<Omit<Theme, "components">>["MuiDivider"] = {
         fontWeight: 500,
 
         "&::before": {
-          backgroundColor: theme.palette.info.main,
+          backgroundColor: theme.palette.grey[200],
         },
         "&::after": {
-          backgroundColor: theme.palette.info.main,
+          backgroundColor: theme.palette.grey[200],
         },
       },
     }),

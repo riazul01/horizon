@@ -1,4 +1,4 @@
-import type { Theme, Components } from "@mui/material/styles";
+import { Theme, Components } from "@mui/material/styles";
 
 const Button: Components<Omit<Theme, "components">>["MuiButton"] = {
   defaultProps: {
@@ -6,7 +6,7 @@ const Button: Components<Omit<Theme, "components">>["MuiButton"] = {
   },
   styleOverrides: {
     root: ({ theme }) => ({
-      color: theme.palette.info.light,
+      color: theme.palette.neutral.lighter,
       borderRadius: Number(theme.shape.borderRadius) * 4,
       textTransform: "initial",
     }),
@@ -15,18 +15,16 @@ const Button: Components<Omit<Theme, "components">>["MuiButton"] = {
       backgroundColor: "transparent !important",
       fontWeight: 500,
     }),
-    // contained: ({ theme }) => ({
-    //   "&.MuiButton-colorPrimary": {
-    //     color: theme.palette.info.light,
-    //     backgroundColor: theme.palette.primary.main,
-    //     "&:hover": { backgroundColor: theme.palette.primary.main },
-    //   },
-    //   "&.MuiButton-colorSecondary": {
-    //     color: theme.palette.text.primary,
-    //     backgroundColor: theme.palette.info.dark,
-    //     "&:hover": { backgroundColor: theme.palette.info.dark },
-    //   },
-    // }),
+    containedPrimary: ({ theme }) => ({
+      color: theme.palette.neutral.lighter,
+      backgroundColor: theme.palette.primary.main,
+      "&:hover": { backgroundColor: theme.palette.primary.main },
+    }),
+    containedSecondary: ({ theme }) => ({
+      color: theme.palette.text.primary,
+      backgroundColor: theme.palette.neutral.light,
+      "&:hover": { backgroundColor: theme.palette.info.dark },
+    }),
     sizeLarge: ({ theme }) => ({
       padding: theme.spacing(1.25, 3),
       fontSize: theme.typography.body1.fontSize,

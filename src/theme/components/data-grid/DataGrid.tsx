@@ -5,7 +5,7 @@ const DataGrid: Components<Omit<Theme, "components">>["MuiDataGrid"] = {
     root: ({ theme }) => ({
       border: "none",
       borderRadius: "0 !important",
-      "--DataGrid-rowBorderColor": theme.palette.info.lighter,
+      "--DataGrid-rowBorderColor": theme.palette.common.white,
       "&:hover, &:focus": {
         "*::-webkit-scrollbar, *::-webkit-scrollbar-thumb": {
           visibility: "visible",

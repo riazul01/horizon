@@ -8,7 +8,7 @@ const PaginationItem: Components<
       color: theme.palette.text.primary,
       fontSize: theme.typography.body2.fontSize,
       "&.Mui-selected": {
-        color: theme.palette.info.lighter,
+        color: theme.palette.common.white,
         backgroundColor: theme.palette.primary.main,
         "&:hover": { backgroundColor: theme.palette.primary.main },
       },

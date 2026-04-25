@@ -5,7 +5,7 @@ const Paper: Components<Omit<Theme, "components">>["MuiPaper"] = {
   styleOverrides: {
     root: ({ theme }) => ({
       padding: theme.spacing(3.5),
-      backgroundColor: theme.palette.info.lighter,
+      backgroundColor: theme.palette.common.white,
       borderRadius: Number(theme.shape.borderRadius) * 5,
       boxShadow: "none",
 

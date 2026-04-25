@@ -1,5 +1,5 @@
 import { PaletteColorOptions, PaletteOptions } from '@mui/material/styles';
-import { gray, red, green, blue, yellow, skyblue, purple, indigo, white } from './colors';
+import { grey, red, green, blue, yellow, skyblue, purple, indigo } from './colors';
 
 declare module '@mui/material/styles' {
   interface PaletteOptions {
@@ -39,26 +39,42 @@ declare module '@mui/material/styles' {
 }
 
 const palette: PaletteOptions = {
+  grey,
+  // neutral: {
+  //   light: gray[100],
+  //   main: gray[500],
+  //   dark: gray[900],
+  // },
   neutral: {
-    light: gray[100],
-    main: gray[500],
-    dark: gray[900],
+    lighter: grey[100],
+    light: grey[300],
+    main: grey[500],
+    dark: grey[700],
+    darker: grey[900],
   },
   primary: {
     light: purple[300],
     main: purple[500],
   },
   secondary: {
+    light: indigo[300],
+    main: indigo[500],
+  },
+  // secondary: {
+  //   light: skyblue[300],
+  //   main: skyblue[500],
+  //   dark: indigo[300],
+  // },
+  // info: {
+  //   lighter: white[100],
+  //   light: white[200],
+  //   main: white[300],
+  //   dark: white[400],
+  //   darker: white[500],
+  // },
+  info: {
     light: skyblue[300],
     main: skyblue[500],
-    dark: indigo[300],
-  },
-  info: {
-    lighter: white[100],
-    light: white[200],
-    main: white[300],
-    dark: white[400],
-    darker: white[500],
   },
   success: {
     main: green[500],
@@ -75,8 +91,8 @@ const palette: PaletteOptions = {
   },
   text: {
     primary: indigo[500],
-    secondary: gray[900],
-    disabled: gray[500],
+    secondary: grey[900],
+    disabled: grey[500],
   },
   gradients: {
     primary: {

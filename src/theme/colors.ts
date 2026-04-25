@@ -1,16 +1,28 @@
-export const white = {
-  100: '#FFFFFF',
-  200: '#FAFCFE',
-  300: '#F4F7FE',
-  400: '#EFF4FB',
-  500: '#E9EDF7',
+export const grey = {
+  100: '#FAFCFE', // from white
+  200: '#F4F7FE', // from white
+  300: '#EFF4FB', // from white
+  400: '#E9EDF7', // from white
+  500: '#E0E5F2', // existing gray 100
+  600: '#C7D0E0',
+  700: '#A3AED0', // existing gray 500
+  800: '#8B97B8',
+  900: '#707EAE', // existing gray 900
 };
 
-export const gray = {
-  100: '#E0E5F2',
-  500: '#A3AED0',
-  900: '#707EAE',
-};
+// export const white = {
+//   100: '#FFFFFF',
+//   200: '#FAFCFE',
+//   300: '#F4F7FE',
+//   400: '#EFF4FB',
+//   500: '#E9EDF7',
+// };
+
+// export const gray = {
+//   100: '#E0E5F2',
+//   500: '#A3AED0',
+//   900: '#707EAE',
+// };
 
 export const blue = {
   500: '#4481EB',

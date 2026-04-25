@@ -16,7 +16,7 @@ const scrollbar = (theme: Theme) => ({
   },
   '*::-webkit-scrollbar-thumb': {
     borderRadius: 3,
-    backgroundColor: theme.palette.neutral.light,
+    backgroundColor: theme.palette.neutral.main,
     visibility: 'hidden',
   },
 });
