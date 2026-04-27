@@ -91,7 +91,7 @@ const palette: PaletteOptions = {
   },
   text: {
     primary: indigo[500],
-    secondary: grey[900],
+    secondary: grey[700],
     disabled: grey[500],
   },
   gradients: {

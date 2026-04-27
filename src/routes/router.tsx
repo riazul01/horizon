@@ -3,6 +3,7 @@ import { Outlet, createBrowserRouter } from "react-router";
 import { rootPaths } from "./paths";
 
 const App = lazy(() => import("App"));
+const MainLayout = lazy(() => import("layouts/main-layout"));
 const Dashboard = lazy(() => import("pages/Dashboard"));
 
 const router = createBrowserRouter(
@@ -17,9 +18,11 @@ const router = createBrowserRouter(
         {
           path: rootPaths.root,
           element: (
-            <Suspense fallback={<h1>Loading...</h1>}>
-              <Outlet />
-            </Suspense>
+            <MainLayout>
+              <Suspense fallback={<h1>Loading...</h1>}>
+                <Outlet />
+              </Suspense>
+            </MainLayout>
           ),
           children: [
             {

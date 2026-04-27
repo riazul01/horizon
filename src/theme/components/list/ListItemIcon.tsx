@@ -5,7 +5,7 @@ const ListItemIcon: Components<Omit<Theme, "components">>["MuiListItemIcon"] = {
     root: ({ theme }) => ({
       minWidth: "0 !important",
       marginRight: theme.spacing(1.75),
-      color: theme.palette.text.disabled,
+      color: theme.palette.text.secondary,
       fontSize: theme.typography.h5.fontSize,
     }),
   },

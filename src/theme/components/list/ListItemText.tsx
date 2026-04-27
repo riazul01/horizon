@@ -5,7 +5,7 @@ const ListItemText: Components<Omit<Theme, "components">>["MuiListItemText"] = {
     root: {},
     primary: ({ theme }) => ({
       marginTop: theme.spacing(0.15),
-      color: theme.palette.text.disabled,
+      color: theme.palette.text.secondary,
       fontSize: theme.typography.body1.fontSize,
       fontWeight: 500,
     }),
