@@ -1,7 +1,16 @@
-import { PaletteColorOptions, PaletteOptions } from '@mui/material/styles';
-import { grey, red, green, blue, yellow, skyblue, purple, indigo } from './colors';
+import { PaletteColorOptions, PaletteOptions } from "@mui/material/styles";
+import {
+  grey,
+  red,
+  green,
+  blue,
+  yellow,
+  skyblue,
+  purple,
+  indigo,
+} from "./colors";
 
-declare module '@mui/material/styles' {
+declare module "@mui/material/styles" {
   interface PaletteOptions {
     neutral?: PaletteColorOptions;
     transparent?: {

@@ -1,8 +1,8 @@
-import Stack from '@mui/material/Stack';
-import Button from '@mui/material/Button';
-import Typography from '@mui/material/Typography';
-import HorizonLogo from 'assets/images/logo-white.png';
-import Image from 'components/base/Image';
+import Stack from "@mui/material/Stack";
+import Button from "@mui/material/Button";
+import Typography from "@mui/material/Typography";
+import HorizonLogo from "assets/images/logo-white.png";
+import Image from "components/base/Image";
 
 const Logo = () => {
   return (
@@ -19,7 +19,7 @@ const Logo = () => {
       left="50%"
       sx={(theme) => ({
         background: `linear-gradient(135deg, ${theme.palette.gradients.primary.state} 0%, ${theme.palette.gradients.primary.main} 100%)`,
-        transform: 'translate(-50%, -50%)',
+        transform: "translate(-50%, -50%)",
       })}
     >
       <Image src={HorizonLogo} sx={{ width: 40, height: 40 }} />
@@ -40,11 +40,11 @@ const SidebarCard = () => {
       mt="auto"
       sx={(theme) => ({
         background: `linear-gradient(135deg, ${theme.palette.gradients.primary.state} 0%, ${theme.palette.gradients.primary.main} 100%)`,
-        position: 'relative',
+        position: "relative",
       })}
     >
       <Logo />
-      <Button sx={{ color: 'white', fontWeight: 700 }}>Upgrade to PRO</Button>
+      <Button sx={{ color: "white", fontWeight: 700 }}>Upgrade to PRO</Button>
       <Typography variant="body2" color="grey.400" lineHeight={1.75}>
         to get access to all features! <br />
         Connect with Venus World!

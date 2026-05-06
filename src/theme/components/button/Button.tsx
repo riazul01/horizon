@@ -11,7 +11,7 @@ const Button: Components<Omit<Theme, "components">>["MuiButton"] = {
       textTransform: "initial",
     }),
     text: ({ theme }) => ({
-      color: theme.palette.text.disabled,
+      color: theme.palette.text.secondary,
       backgroundColor: "transparent !important",
       fontWeight: 500,
     }),

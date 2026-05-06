@@ -7,7 +7,7 @@ import IconifyIcon from "components/base/IconifyIcon";
 import DateSelect from "./DateSelect";
 import SpentChart from "./SpentChart";
 
-export const spentChartData = {
+const spentChartData = {
   line1: [80, 100, 80, 150, 100, 120],
   line2: [20, 60, 10, 80, 30, 80],
 };
@@ -24,7 +24,7 @@ const TotalSpent = () => {
           justifyContent="center"
           height={36}
           width={36}
-          bgcolor="info.main"
+          bgcolor="grey.200"
           borderRadius={2.5}
         >
           <IconifyIcon
@@ -41,7 +41,7 @@ const TotalSpent = () => {
             $37.5K
           </Typography>
           <Stack spacing={1}>
-            <Typography variant="body2" color="text.disabled" fontWeight={500}>
+            <Typography variant="body2" color="text.secondary" fontWeight={500}>
               Total Spent
             </Typography>
 
@@ -72,10 +72,10 @@ const TotalSpent = () => {
           </Stack>
         </Box>
 
-        {/* <SpentChart
+        <SpentChart
           data={spentChartData}
           sx={{ width: 1, height: "235px !important" }}
-        /> */}
+        />
       </Stack>
     </Box>
   );

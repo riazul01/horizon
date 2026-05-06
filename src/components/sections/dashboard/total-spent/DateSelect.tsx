@@ -1,7 +1,6 @@
 import { AdapterDayjs } from "@mui/x-date-pickers/AdapterDayjs";
 import { LocalizationProvider } from "@mui/x-date-pickers/LocalizationProvider";
 import { DatePicker } from "@mui/x-date-pickers/DatePicker";
-import customShadows from "theme/shadows";
 import dayjs from "dayjs";
 
 const DateSelect = () => {
@@ -12,51 +11,44 @@ const DateSelect = () => {
         defaultValue={dayjs("Jan-2024")}
         format="MMM YYYY"
         sx={(theme) => ({
-          boxShadow: "none",
-          "& .MuiInputBase-root": {
-            p: 0,
-            border: "none",
-            background: `${theme.palette.info.dark} !important`,
-            borderRadius: 1.5,
-          },
-          "& .MuiOutlinedInput-root": {
-            pr: 1.75,
-            "& .MuiOutlinedInput-notchedOutline": {
-              borderWidth: 0,
-            },
-            "&:hover .MuiOutlinedInput-notchedOutline": {
-              borderWidth: 0,
-            },
-            "&.Mui-focused .MuiOutlinedInput-notchedOutline": {
-              borderWidth: 0,
+          boxShadow: 0,
+          flexShrink: 0,
+          "& .MuiPickersInputBase-root": {
+            px: 1,
+            color: "neutral.darker",
+            background: `${theme.palette.neutral.light} !important`,
+
+            "& .MuiPickersInputBase-sectionsContainer": {
+              py: 0.75,
+              width: "auto",
+              minWidth: 80,
             },
           },
-          "& .MuiOutlinedInput-input": {
-            p: 1,
-            color: "text.secondary",
-            fontSize: "caption.fontSize",
-            fontWeight: 500,
-            width: 60,
+          "& .MuiPickersOutlinedInput-root": {
+            "& .MuiPickersOutlinedInput-notchedOutline": {
+              borderWidth: 0,
+            },
+            "&:hover .MuiPickersOutlinedInput-notchedOutline": {
+              borderWidth: 0,
+            },
+            "&.Mui-focused .MuiPickersOutlinedInput-notchedOutline": {
+              borderWidth: 0,
+            },
+          },
+          "& .MuiPickersSectionList-sectionContent": {
+            color: "neutral.darker",
+            fontSize: "body2.fontSize",
           },
           "& .MuiIconButton-edgeEnd": {
-            color: "text.secondary",
-            backgroundColor: "transparent !important",
-            "& .MuiSvgIcon-fontSizeMedium": {
+            color: "neutral.darker",
+            background: "transparent !important",
+            margin: 0,
+
+            "& > svg": {
               fontSize: "subtitle1.fontSize",
             },
           },
         })}
-        slotProps={{
-          popper: {
-            sx: {
-              "& .MuiPaper-root": {
-                p: 0,
-                boxShadow: customShadows[0],
-                borderRadius: 2.5,
-              },
-            },
-          },
-        }}
       />
     </LocalizationProvider>
   );

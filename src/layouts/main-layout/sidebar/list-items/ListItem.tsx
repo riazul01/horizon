@@ -1,15 +1,21 @@
-import { MenuItem } from 'routes/sitemap';
-import Link from '@mui/material/Link';
-import Box from '@mui/material/Box';
-import Stack from '@mui/material/Stack';
-import ListItemIcon from '@mui/material/ListItemIcon';
-import ListItemButton from '@mui/material/ListItemButton';
-import ListItemText from '@mui/material/ListItemText';
-import IconifyIcon from 'components/base/IconifyIcon';
+import { MenuItem } from "routes/sitemap";
+import Link from "@mui/material/Link";
+import Box from "@mui/material/Box";
+import Stack from "@mui/material/Stack";
+import ListItemIcon from "@mui/material/ListItemIcon";
+import ListItemButton from "@mui/material/ListItemButton";
+import ListItemText from "@mui/material/ListItemText";
+import IconifyIcon from "components/base/IconifyIcon";
 
 const ListItem = ({ subheader, icon, path, active }: MenuItem) => {
   return (
-    <Stack mb={1} component={Link} href={path} alignItems="center" justifyContent="space-between">
+    <Stack
+      mb={1}
+      component={Link}
+      href={path}
+      alignItems="center"
+      justifyContent="space-between"
+    >
       <ListItemButton>
         <ListItemIcon>
           {icon && (
@@ -17,7 +23,7 @@ const ListItem = ({ subheader, icon, path, active }: MenuItem) => {
               icon={icon}
               fontSize="h4.fontSize"
               sx={{
-                color: active ? 'primary.main' : null,
+                color: active ? "primary.main" : null,
               }}
             />
           )}
@@ -25,8 +31,8 @@ const ListItem = ({ subheader, icon, path, active }: MenuItem) => {
         <ListItemText
           primary={subheader}
           sx={{
-            '& .MuiListItemText-primary': {
-              color: active ? 'primary.main' : null,
+            "& .MuiListItemText-primary": {
+              color: active ? "primary.main" : null,
               fontWeight: active ? 600 : 500,
             },
           }}
@@ -37,7 +43,7 @@ const ListItem = ({ subheader, icon, path, active }: MenuItem) => {
         height={36}
         width={4}
         borderRadius={10}
-        bgcolor={active && path === '/' ? 'primary.main' : 'transparent'}
+        bgcolor={active && path === "/" ? "primary.main" : "transparent"}
       />
     </Stack>
   );

@@ -12,23 +12,18 @@ const Analytics = () => {
       <Grid size={{ xs: 12, sm: 6, md: 4, xl: 2 }}>
         <Earnings />
       </Grid>
-
       <Grid size={{ xs: 12, sm: 6, md: 4, xl: 2 }}>
         <Spend />
       </Grid>
-
       <Grid size={{ xs: 12, sm: 6, md: 4, xl: 2 }}>
         <Sales />
       </Grid>
-
       <Grid size={{ xs: 12, sm: 6, md: 4, xl: 2 }}>
         <Balance />
       </Grid>
-
       <Grid size={{ xs: 12, sm: 6, md: 4, xl: 2 }}>
         <Tasks />
       </Grid>
-
       <Grid size={{ xs: 12, sm: 6, md: 4, xl: 2 }}>
         <Projects />
       </Grid>

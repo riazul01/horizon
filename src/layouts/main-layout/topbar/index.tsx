@@ -1,16 +1,16 @@
-import Link from '@mui/material/Link';
-import Stack from '@mui/material/Stack';
-import Badge from '@mui/material/Badge';
-import Toolbar from '@mui/material/Toolbar';
-import TextField from '@mui/material/TextField';
-import ButtonBase from '@mui/material/ButtonBase';
-import IconButton from '@mui/material/IconButton';
-import InputAdornment from '@mui/material/InputAdornment';
-import IconifyIcon from 'components/base/IconifyIcon';
-import HorizonLogo from 'assets/images/logo-main.png';
-import Image from 'components/base/Image';
-import ProfileMenu from './ProfileMenu';
-import LanguageSelect from './LanguageSelect';
+import Link from "@mui/material/Link";
+import Stack from "@mui/material/Stack";
+import Badge from "@mui/material/Badge";
+import Toolbar from "@mui/material/Toolbar";
+import TextField from "@mui/material/TextField";
+import ButtonBase from "@mui/material/ButtonBase";
+import IconButton from "@mui/material/IconButton";
+import InputAdornment from "@mui/material/InputAdornment";
+import IconifyIcon from "components/base/IconifyIcon";
+import HorizonLogo from "assets/images/logo-main.png";
+import Image from "components/base/Image";
+import ProfileMenu from "./ProfileMenu";
+import LanguageSelect from "./LanguageSelect";
 
 interface TopbarProps {
   isClosing: boolean;
@@ -38,12 +38,15 @@ const Topbar = ({ isClosing, mobileOpen, setMobileOpen }: TopbarProps) => {
           component={Link}
           href="/"
           disableRipple
-          sx={{ lineHeight: 0, display: { xs: 'none', sm: 'block', lg: 'none' } }}
+          sx={{
+            lineHeight: 0,
+            display: { xs: "none", sm: "block", lg: "none" },
+          }}
         >
           <Image src={HorizonLogo} alt="logo" height={44} width={44} />
         </ButtonBase>
 
-        <Toolbar sx={{ display: { xm: 'block', lg: 'none' } }}>
+        <Toolbar sx={{ display: { xm: "block", lg: "none" } }}>
           <IconButton
             size="large"
             edge="start"
@@ -55,8 +58,13 @@ const Topbar = ({ isClosing, mobileOpen, setMobileOpen }: TopbarProps) => {
           </IconButton>
         </Toolbar>
 
-        <Toolbar sx={{ display: { xm: 'block', md: 'none' } }}>
-          <IconButton size="large" edge="start" color="inherit" aria-label="search">
+        <Toolbar sx={{ display: { xm: "block", md: "none" } }}>
+          <IconButton
+            size="large"
+            edge="start"
+            color="inherit"
+            aria-label="search"
+          >
             <IconifyIcon icon="bx:search" />
           </IconButton>
         </Toolbar>
@@ -64,7 +72,7 @@ const Topbar = ({ isClosing, mobileOpen, setMobileOpen }: TopbarProps) => {
         <TextField
           variant="filled"
           placeholder="Search"
-          sx={{ width: 320, display: { xs: 'none', md: 'flex' } }}
+          sx={{ width: 320, display: { xs: "none", md: "flex" } }}
           InputProps={{
             endAdornment: (
               <InputAdornment position="end">

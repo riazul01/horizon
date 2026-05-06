@@ -18,9 +18,6 @@ const InputAdornment: Components<
     positionStart: ({ theme }) => ({
       paddingRight: theme.spacing(1),
     }),
-    positionEnd: ({ theme }) => ({
-      paddingRight: theme.spacing(1),
-    }),
   },
 };
 

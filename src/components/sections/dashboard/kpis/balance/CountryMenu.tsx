@@ -1,12 +1,13 @@
-import { useState } from 'react';
-import Box from '@mui/material/Box';
-import Menu from '@mui/material/Menu';
-import Stack from '@mui/material/Stack';
-import MenuItem from '@mui/material/MenuItem';
-import Typography from '@mui/material/Typography';
-import ListItemText from '@mui/material/ListItemText';
-import ListItemIcon from '@mui/material/ListItemIcon';
-import IconifyIcon from 'components/base/IconifyIcon';
+import { useState } from "react";
+import Box from "@mui/material/Box";
+import Menu from "@mui/material/Menu";
+import Stack from "@mui/material/Stack";
+import MenuItem from "@mui/material/MenuItem";
+import Typography from "@mui/material/Typography";
+import ListItemText from "@mui/material/ListItemText";
+import ListItemIcon from "@mui/material/ListItemIcon";
+import IconifyIcon from "components/base/IconifyIcon";
+import { listClasses } from "@mui/material";
 
 interface Country {
   id: number;
@@ -17,23 +18,23 @@ interface Country {
 const countries: Country[] = [
   {
     id: 1,
-    name: 'United States',
-    flag: 'circle-flags:um',
+    name: "United States",
+    flag: "circle-flags:um",
   },
   {
     id: 2,
-    name: 'England',
-    flag: 'emojione:flag-england',
+    name: "England",
+    flag: "emojione:flag-england",
   },
   {
     id: 3,
-    name: 'Sweden',
-    flag: 'emojione:flag-for-sweden',
+    name: "Sweden",
+    flag: "emojione:flag-for-sweden",
   },
   {
     id: 4,
-    name: 'Turkey',
-    flag: 'emojione:flag-for-turkey',
+    name: "Turkey",
+    flag: "emojione:flag-for-turkey",
   },
 ];
 
@@ -62,10 +63,14 @@ const CountryMenu = () => {
         direction="row"
         spacing={0.5}
         alignItems="center"
-        sx={{ cursor: 'pointer' }}
+        sx={{ cursor: "pointer" }}
       >
         <IconifyIcon icon={country.flag} fontSize={50} />
-        <IconifyIcon icon="ri:arrow-down-s-line" color="text.disabled" fontSize={24} />
+        <IconifyIcon
+          icon="ri:arrow-down-s-line"
+          color="text.secondary"
+          fontSize={24}
+        />
       </Stack>
       <Menu
         anchorEl={anchorEl}
@@ -75,21 +80,24 @@ const CountryMenu = () => {
         onClick={handleMenuClose}
         sx={{
           mt: 0.5,
-          '& .MuiList-root': {
+          [`& .${listClasses.root}`]: {
             width: 190,
           },
         }}
-        transformOrigin={{ horizontal: 'right', vertical: 'top' }}
-        anchorOrigin={{ horizontal: 'right', vertical: 'bottom' }}
+        transformOrigin={{ horizontal: "right", vertical: "top" }}
+        anchorOrigin={{ horizontal: "right", vertical: "bottom" }}
       >
         {countries.map((item, index) => {
           return (
             <MenuItem
               key={item.id}
               onClick={() => handleMenuItemClick(countries[index])}
-              sx={{ mb: 0.5, bgcolor: country.id === item.id ? 'info.main' : null }}
+              sx={{
+                mb: 0.5,
+                bgcolor: country.id === item.id ? "grey.200" : null,
+              }}
             >
-              <ListItemIcon sx={{ mr: 1.5, fontSize: 'h2.fontSize' }}>
+              <ListItemIcon sx={{ mr: 1.5, fontSize: "h2.fontSize" }}>
                 <IconifyIcon icon={item.flag} />
               </ListItemIcon>
               <ListItemText>

@@ -1,13 +1,13 @@
-import { useState } from 'react';
-import { MenuItem } from 'routes/sitemap';
-import Box from '@mui/material/Box';
-import Link from '@mui/material/Link';
-import List from '@mui/material/List';
-import Collapse from '@mui/material/Collapse';
-import ListItemIcon from '@mui/material/ListItemIcon';
-import ListItemText from '@mui/material/ListItemText';
-import ListItemButton from '@mui/material/ListItemButton';
-import IconifyIcon from 'components/base/IconifyIcon';
+import { useState } from "react";
+import { MenuItem } from "routes/sitemap";
+import Box from "@mui/material/Box";
+import Link from "@mui/material/Link";
+import List from "@mui/material/List";
+import Collapse from "@mui/material/Collapse";
+import ListItemIcon from "@mui/material/ListItemIcon";
+import ListItemText, { listItemTextClasses } from "@mui/material/ListItemText";
+import ListItemButton from "@mui/material/ListItemButton";
+import IconifyIcon from "components/base/IconifyIcon";
 
 const CollapseListItem = ({ subheader, active, items, icon }: MenuItem) => {
   const [open, setOpen] = useState(false);
@@ -24,7 +24,7 @@ const CollapseListItem = ({ subheader, active, items, icon }: MenuItem) => {
             <IconifyIcon
               icon={icon}
               sx={{
-                color: active ? 'primary.main' : null,
+                color: active ? "primary.main" : null,
               }}
             />
           )}
@@ -32,17 +32,17 @@ const CollapseListItem = ({ subheader, active, items, icon }: MenuItem) => {
         <ListItemText
           primary={subheader}
           sx={{
-            '& .MuiListItemText-primary': {
-              color: active ? 'primary.main' : null,
+            [`& .${listItemTextClasses.primary}`]: {
+              color: active ? "primary.main" : null,
             },
           }}
         />
         <IconifyIcon
           icon="iconamoon:arrow-down-2-duotone"
           sx={{
-            color: active ? 'primary.main' : 'text.disabled',
-            transform: open ? 'rotate(180deg)' : 'rotate(0deg)',
-            transition: 'transform 0.2s ease-in-out',
+            color: active ? "primary.main" : "text.secondary",
+            transform: open ? "rotate(180deg)" : "rotate(0deg)",
+            transition: "transform 0.2s ease-in-out",
           }}
         />
       </ListItemButton>
@@ -55,13 +55,13 @@ const CollapseListItem = ({ subheader, active, items, icon }: MenuItem) => {
                 key={route.pathName}
                 component={Link}
                 href={route.path}
-                sx={{ ml: 2.25, bgcolor: route.active ? 'grey.200' : null }}
+                sx={{ ml: 2.25, bgcolor: route.active ? "grey.200" : null }}
               >
                 <ListItemText
                   primary={route.pathName}
                   sx={{
-                    '& .MuiListItemText-primary': {
-                      color: 'text.disabled',
+                    [`& .${listItemTextClasses.primary}`]: {
+                      color: "text.secondary",
                     },
                   }}
                 />

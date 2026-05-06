@@ -48,7 +48,7 @@ const DataGrid: Components<Omit<Theme, "components">>["MuiDataGrid"] = {
       },
     }),
     columnHeaderTitle: ({ theme }) => ({
-      color: theme.palette.text.disabled,
+      color: theme.palette.text.secondary,
       fontSize: theme.typography.body2.fontSize,
       fontWeight: 500,
     }),

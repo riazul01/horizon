@@ -5,7 +5,7 @@ const ListItemButton: Components<
 >["MuiListItemButton"] = {
   styleOverrides: {
     root: ({ theme }) => ({
-      color: theme.palette.text.disabled,
+      color: theme.palette.text.secondary,
       padding: theme.spacing(0.875, 1.25),
       borderRadius: Number(theme.shape.borderRadius) * 1.25,
       "&:hover": { backgroundColor: theme.palette.grey[200] },

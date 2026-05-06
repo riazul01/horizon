@@ -4,12 +4,8 @@ const MonthCalendar: Components<Omit<Theme, "components">>["MuiMonthCalendar"] =
   {
     styleOverrides: {
       root: ({ theme }) => ({
-        "& .MuiPickersMonth-root": {
-          "& .MuiPickersMonth-monthButton": {
-            "&.Mui-selected": {
-              backgroundColor: theme.palette.primary.main,
-            },
-          },
+        "& .MuiMonthCalendar-button.Mui-selected": {
+          background: `${theme.palette.primary.main} !important`,
         },
       }),
     },

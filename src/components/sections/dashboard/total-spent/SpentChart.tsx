@@ -45,7 +45,7 @@ const SpentChart = ({ data, ...rest }: SpentChartProps) => {
         axisPointer: {
           type: "none",
           label: {
-            backgroundColor: theme.palette.info.light,
+            backgroundColor: theme.palette.neutral.lighter,
           },
         },
         backgroundColor: theme.palette.primary.dark,
@@ -53,7 +53,7 @@ const SpentChart = ({ data, ...rest }: SpentChartProps) => {
         borderRadius: 10,
         borderWidth: 0,
         textStyle: {
-          color: theme.palette.info.light,
+          color: theme.palette.neutral.lighter,
           fontFamily: theme.typography.fontFamily,
         },
         extraCssText: "border: none; box-shadow: none",
@@ -88,7 +88,7 @@ const SpentChart = ({ data, ...rest }: SpentChartProps) => {
         },
         axisLabel: {
           margin: 10,
-          color: theme.palette.text.disabled,
+          color: theme.palette.text.secondary,
           fontSize: theme.typography.caption.fontSize,
           fontFamily: theme.typography.fontFamily,
           fontWeight: 500,
@@ -148,25 +148,25 @@ const SpentChart = ({ data, ...rest }: SpentChartProps) => {
           smooth: true,
           showSymbol: false,
           itemStyle: {
-            color: theme.palette.secondary.main,
+            color: theme.palette.info.main,
           },
           lineStyle: {
             width: 4,
             type: "solid",
             cap: "round",
-            color: theme.palette.secondary.main,
+            color: theme.palette.info.main,
           },
           emphasis: {
             focus: "series",
             scale: 3,
             itemStyle: {
               borderWidth: 3,
-              borderColor: theme.palette.secondary.main,
+              borderColor: theme.palette.info.main,
             },
             lineStyle: {
               width: 4,
               shadowBlur: 25,
-              shadowColor: theme.palette.secondary.main,
+              shadowColor: theme.palette.info.main,
               shadowOffsetX: 0,
               shadowOffsetY: 20,
             },

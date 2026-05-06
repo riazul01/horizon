@@ -1,7 +1,7 @@
-import Paper from '@mui/material/Paper';
-import Stack from '@mui/material/Stack';
-import Typography from '@mui/material/Typography';
-import CountryMenu from './CountryMenu';
+import Paper from "@mui/material/Paper";
+import Stack from "@mui/material/Stack";
+import Typography from "@mui/material/Typography";
+import CountryMenu from "./CountryMenu";
 
 const Balance = () => {
   return (
@@ -9,11 +9,11 @@ const Balance = () => {
       component={Paper}
       alignItems="center"
       justifyContent="space-between"
-      p={2.5}
       height={100}
+      p={2.5}
     >
       <div>
-        <Typography variant="body2" color="text.disabled">
+        <Typography variant="body2" color="text.secondary">
           Your Balance
         </Typography>
         <Typography mt={0.25} variant="h3">

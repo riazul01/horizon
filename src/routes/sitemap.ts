@@ -1,4 +1,4 @@
-import paths, { rootPaths } from './paths';
+import paths, { rootPaths } from "./paths";
 
 export interface SubMenuItem {
   subheader: string;
@@ -22,47 +22,47 @@ export interface MenuItem {
 const sitemap: MenuItem[] = [
   {
     id: 1,
-    subheader: 'Dashboard',
+    subheader: "Dashboard",
     path: rootPaths.root,
-    icon: 'ic:round-home',
+    icon: "ic:round-home",
     active: true,
   },
   {
     id: 2,
-    subheader: 'NFT Marketplace',
-    path: '#!',
-    icon: 'ic:outline-shopping-cart',
+    subheader: "NFT Marketplace",
+    path: "#!",
+    icon: "ic:outline-shopping-cart",
   },
   {
     id: 3,
-    subheader: 'Tables',
-    path: '#!',
-    icon: 'ic:round-bar-chart',
+    subheader: "Tables",
+    path: "#!",
+    icon: "ic:round-bar-chart",
   },
   {
     id: 4,
-    subheader: 'Kanban',
-    path: '#!',
-    icon: 'ic:round-dashboard',
+    subheader: "Kanban",
+    path: "#!",
+    icon: "ic:round-dashboard",
   },
   {
     id: 5,
-    subheader: 'Profile',
-    path: '#!',
-    icon: 'ic:baseline-person',
+    subheader: "Profile",
+    path: "#!",
+    icon: "ic:baseline-person",
   },
   {
     id: 6,
-    subheader: 'Sign In',
+    subheader: "Sign In",
     path: paths.signin,
-    icon: 'ic:round-lock',
+    icon: "ic:round-lock",
     active: true,
   },
   {
     id: 7,
-    subheader: 'Sign Up',
+    subheader: "Sign Up",
     path: paths.signup,
-    icon: 'ic:baseline-person-add-alt-1',
+    icon: "ic:baseline-person-add-alt-1",
     active: true,
   },
 ];

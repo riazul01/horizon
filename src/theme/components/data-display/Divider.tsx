@@ -10,7 +10,7 @@ const Divider: Components<Omit<Theme, "components">>["MuiDivider"] = {
 
       "&.MuiDivider-withChildren": {
         height: "0 !important",
-        color: theme.palette.text.disabled,
+        color: theme.palette.text.secondary,
         backgroundColor: "transparent",
         fontWeight: 500,
 
