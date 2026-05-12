@@ -48,6 +48,7 @@ import DataGrid from "./components/data-grid/DataGrid";
 import DateCalendar from "./components/date-picker/DateCalendar";
 import YearCalendar from "./components/date-picker/YearCalendar";
 import MonthCalendar from "./components/date-picker/MonthCalendar";
+import PickerPopper from "./components/date-picker/PickerPopper";
 
 import CssBaseline from "./components/utils/CssBaseline";
 
@@ -115,6 +116,7 @@ export const theme = createTheme({
     MuiDateCalendar: DateCalendar,
     MuiMonthCalendar: MonthCalendar,
     MuiYearCalendar: YearCalendar,
+    MuiPickerPopper: PickerPopper,
 
     MuiCssBaseline: CssBaseline,
   },

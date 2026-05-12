@@ -19,9 +19,9 @@ const DateSelect = () => {
             background: `${theme.palette.neutral.light} !important`,
 
             "& .MuiPickersInputBase-sectionsContainer": {
-              py: 0.75,
+              py: 0.5,
               width: "auto",
-              minWidth: 80,
+              minWidth: 60,
             },
           },
           "& .MuiPickersOutlinedInput-root": {
@@ -37,7 +37,9 @@ const DateSelect = () => {
           },
           "& .MuiPickersSectionList-sectionContent": {
             color: "neutral.darker",
-            fontSize: "body2.fontSize",
+            fontSize: "caption.fontSize",
+            lineHeight: 2,
+            fontWeight: 500,
           },
           "& .MuiIconButton-edgeEnd": {
             color: "neutral.darker",
