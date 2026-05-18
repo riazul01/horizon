@@ -4,6 +4,8 @@ import TotalSpent from "components/sections/dashboard/total-spent";
 import Revenue from "components/sections/dashboard/revenue";
 import CardSecurity from "components/sections/dashboard/CardSecurity";
 import Tasks from "components/sections/dashboard/tasks";
+import DailyTraffic from "components/sections/dashboard/daily-traffic";
+import YourPiChart from "components/sections/dashboard/your-pi-chart";
 
 const Dashboard = () => {
   return (
@@ -22,6 +24,12 @@ const Dashboard = () => {
       </Grid>
       <Grid size={{ xs: 12, md: 6, lg: 4, xl: 3 }}>
         <Tasks />
+      </Grid>
+      <Grid size={{ xs: 12, md: 6, lg: 4, xl: 3 }}>
+        <DailyTraffic />
+      </Grid>
+      <Grid size={{ xs: 12, md: 6, lg: 4, xl: 3 }}>
+        <YourPiChart />
       </Grid>
     </Grid>
   );
