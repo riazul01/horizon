@@ -6,6 +6,7 @@ import CardSecurity from "components/sections/dashboard/CardSecurity";
 import Tasks from "components/sections/dashboard/tasks";
 import DailyTraffic from "components/sections/dashboard/daily-traffic";
 import YourPiChart from "components/sections/dashboard/your-pi-chart";
+import Trending from "components/sections/dashboard/trending";
 
 const Dashboard = () => {
   return (
@@ -30,6 +31,9 @@ const Dashboard = () => {
       </Grid>
       <Grid size={{ xs: 12, md: 6, lg: 4, xl: 3 }}>
         <YourPiChart />
+      </Grid>
+      <Grid size={{ xs: 12, lg: 8, xl: 6 }}>
+        <Trending />
       </Grid>
     </Grid>
   );
