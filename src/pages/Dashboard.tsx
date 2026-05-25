@@ -7,6 +7,8 @@ import Tasks from "components/sections/dashboard/tasks";
 import DailyTraffic from "components/sections/dashboard/daily-traffic";
 import YourPiChart from "components/sections/dashboard/your-pi-chart";
 import Trending from "components/sections/dashboard/trending";
+import History from "components/sections/dashboard/history";
+import Calendar from "components/sections/dashboard/Calendar";
 
 const Dashboard = () => {
   return (
@@ -34,6 +36,12 @@ const Dashboard = () => {
       </Grid>
       <Grid size={{ xs: 12, lg: 8, xl: 6 }}>
         <Trending />
+      </Grid>
+      <Grid size={{ xs: 12, md: 6, lg: 4, xl: 3 }}>
+        <History />
+      </Grid>
+      <Grid size={{ xs: 12, md: 6, lg: 4, xl: 3 }}>
+        <Calendar />
       </Grid>
     </Grid>
   );

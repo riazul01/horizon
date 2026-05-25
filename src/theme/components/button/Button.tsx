@@ -17,13 +17,11 @@ const Button: Components<Omit<Theme, "components">>["MuiButton"] = {
     }),
     containedPrimary: ({ theme }) => ({
       color: theme.palette.neutral.lighter,
-      backgroundColor: theme.palette.primary.main,
-      "&:hover": { backgroundColor: theme.palette.primary.main },
+      backgroundColor: `${theme.palette.primary.main} !important`,
     }),
     containedSecondary: ({ theme }) => ({
       color: theme.palette.text.primary,
-      backgroundColor: theme.palette.neutral.light,
-      "&:hover": { backgroundColor: theme.palette.info.dark },
+      backgroundColor: `${theme.palette.neutral.light} !important`,
     }),
     sizeLarge: ({ theme }) => ({
       padding: theme.spacing(1.25, 3),
