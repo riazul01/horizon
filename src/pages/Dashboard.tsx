@@ -9,6 +9,8 @@ import YourPiChart from "components/sections/dashboard/your-pi-chart";
 import Trending from "components/sections/dashboard/trending";
 import History from "components/sections/dashboard/history";
 import Calendar from "components/sections/dashboard/Calendar";
+import BusinessDesign from "components/sections/dashboard/BusinessDesign";
+import TeamMembers from "components/sections/dashboard/team-members";
 
 const Dashboard = () => {
   return (
@@ -42,6 +44,12 @@ const Dashboard = () => {
       </Grid>
       <Grid size={{ xs: 12, md: 6, lg: 4, xl: 3 }}>
         <Calendar />
+      </Grid>
+      <Grid size={{ xs: 12, md: 6, lg: 4, xl: 3 }}>
+        <BusinessDesign />
+      </Grid>
+      <Grid size={{ xs: 12, md: 6, lg: 4, xl: 3 }}>
+        <TeamMembers />
       </Grid>
     </Grid>
   );
