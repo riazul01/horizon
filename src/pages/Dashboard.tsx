@@ -11,6 +11,7 @@ import History from "components/sections/dashboard/history";
 import Calendar from "components/sections/dashboard/Calendar";
 import BusinessDesign from "components/sections/dashboard/BusinessDesign";
 import TeamMembers from "components/sections/dashboard/team-members";
+import ComplexTable from "components/sections/dashboard/complex-table";
 
 const Dashboard = () => {
   return (
@@ -50,6 +51,9 @@ const Dashboard = () => {
       </Grid>
       <Grid size={{ xs: 12, md: 6, lg: 4, xl: 3 }}>
         <TeamMembers />
+      </Grid>
+      <Grid size={{ xs: 12, lg: 8, xl: 6 }}>
+        <ComplexTable />
       </Grid>
     </Grid>
   );

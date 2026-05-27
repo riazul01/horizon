@@ -41,7 +41,7 @@ const DataGrid: Components<Omit<Theme, "components">>["MuiDataGrid"] = {
     columnHeader: ({ theme }) => ({
       padding: 0,
       borderBottom: 1,
-      borderColor: `${theme.palette.info.main} !important`,
+      borderColor: `${theme.palette.grey[200]} !important`,
       height: "3rem !important",
       "&:focus-within": {
         outline: "none !important",
@@ -68,7 +68,7 @@ const DataGrid: Components<Omit<Theme, "components">>["MuiDataGrid"] = {
       border: 0,
       borderTop: 1,
       borderStyle: "solid",
-      borderColor: `${theme.palette.info.main} !important`,
+      borderColor: `${theme.palette.grey[200]} !important`,
     }),
   },
 };
