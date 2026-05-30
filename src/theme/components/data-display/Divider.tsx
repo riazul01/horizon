@@ -1,4 +1,5 @@
 import type { Theme, Components } from "@mui/material/styles";
+import { dividerClasses } from "@mui/material";
 
 const Divider: Components<Omit<Theme, "components">>["MuiDivider"] = {
   styleOverrides: {
@@ -8,7 +9,7 @@ const Divider: Components<Omit<Theme, "components">>["MuiDivider"] = {
       backgroundColor: "transparent",
       borderColor: theme.palette.grey[200],
 
-      "&.MuiDivider-withChildren": {
+      [`&.${dividerClasses.withChildren}`]: {
         height: "0 !important",
         color: theme.palette.text.secondary,
         backgroundColor: "transparent",

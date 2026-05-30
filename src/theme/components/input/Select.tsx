@@ -1,13 +1,14 @@
 import type { Theme, Components } from "@mui/material/styles";
+import { boxClasses, inputBaseClasses } from "@mui/material";
 
 const Select: Components<Omit<Theme, "components">>["MuiSelect"] = {
   styleOverrides: {
     root: ({ theme }) => ({
       padding: theme.spacing(0, 1.25),
       borderRadius: Number(theme.shape.borderRadius) * 4.5,
-      "&.MuiInputBase-root": {
+      [`&.${inputBaseClasses.root}`]: {
         border: "none",
-        "& .MuiBox-root": {
+        [`& .${boxClasses.root}`]: {
           minWidth: 20,
         },
       },

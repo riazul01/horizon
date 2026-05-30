@@ -1,4 +1,5 @@
 import type { Theme, Components } from "@mui/material/styles";
+import { iconButtonClasses } from "@mui/material/IconButton";
 
 const DataGrid: Components<Omit<Theme, "components">>["MuiDataGrid"] = {
   styleOverrides: {
@@ -53,7 +54,7 @@ const DataGrid: Components<Omit<Theme, "components">>["MuiDataGrid"] = {
       fontWeight: 500,
     }),
     iconButtonContainer: () => ({
-      "& .MuiIconButton-root": {
+      [`& .${iconButtonClasses.root}`]: {
         backgroundColor: "transparent !important",
         border: "none",
       },

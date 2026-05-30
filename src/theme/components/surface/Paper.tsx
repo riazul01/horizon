@@ -1,4 +1,5 @@
 import type { Theme, Components } from "@mui/material/styles";
+import { menuClasses } from "@mui/material/Menu";
 import customShadows from "theme/shadows";
 
 const Paper: Components<Omit<Theme, "components">>["MuiPaper"] = {
@@ -9,7 +10,7 @@ const Paper: Components<Omit<Theme, "components">>["MuiPaper"] = {
       borderRadius: Number(theme.shape.borderRadius) * 5,
       boxShadow: "none",
 
-      "&.MuiMenu-paper": {
+      [`&.${menuClasses.paper}`]: {
         padding: 0,
         boxShadow: customShadows[0],
         borderRadius: Number(theme.shape.borderRadius) * 2.5,

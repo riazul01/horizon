@@ -1,4 +1,6 @@
 import type { Theme, Components } from "@mui/material/styles";
+import { inputAdornmentClasses } from "@mui/material/InputAdornment";
+import { boxClasses } from "@mui/material/Box";
 
 const InputAdornment: Components<
   Omit<Theme, "components">
@@ -9,8 +11,8 @@ const InputAdornment: Components<
       color: theme.palette.text.primary,
       fontSize: theme.typography.h5.fontSize,
 
-      "&.MuiInputAdornment-sizeSmall": {
-        "& .MuiBox-root": {
+      [`&.${inputAdornmentClasses.sizeSmall}`]: {
+        [`& .${boxClasses.root}`]: {
           fontSize: theme.typography.h6.fontSize,
         },
       },
