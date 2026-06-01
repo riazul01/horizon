@@ -1,6 +1,7 @@
 import { Suspense, lazy } from "react";
 import { Outlet, createBrowserRouter } from "react-router";
 import { rootPaths } from "./paths";
+import Error404 from "pages/Error404";
 
 const App = lazy(() => import("App"));
 const MainLayout = lazy(() => import("layouts/main-layout"));
@@ -33,7 +34,7 @@ const router = createBrowserRouter(
         },
         {
           path: "*",
-          element: <h1>404 - Page not found!</h1>,
+          element: <Error404 />,
         },
       ],
     },
