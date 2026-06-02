@@ -1,10 +1,14 @@
 import { Suspense, lazy } from "react";
 import { Outlet, createBrowserRouter } from "react-router";
-import { rootPaths } from "./paths";
+import paths, { rootPaths } from "./paths";
+
+import Signin from "pages/authentication/Signin";
+import Signup from "pages/authentication/Signup";
 import Error404 from "pages/Error404";
 
 const App = lazy(() => import("App"));
 const MainLayout = lazy(() => import("layouts/main-layout"));
+const AuthLayout = lazy(() => import("layouts/auth-layout"));
 const Dashboard = lazy(() => import("pages/Dashboard"));
 
 const router = createBrowserRouter(
@@ -29,6 +33,20 @@ const router = createBrowserRouter(
             {
               index: true,
               element: <Dashboard />,
+            },
+          ],
+        },
+        {
+          path: rootPaths.authRoot,
+          element: <AuthLayout />,
+          children: [
+            {
+              path: paths.signin,
+              element: <Signin />,
+            },
+            {
+              path: paths.signup,
+              element: <Signup />,
             },
           ],
         },
