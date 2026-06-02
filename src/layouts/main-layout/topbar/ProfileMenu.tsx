@@ -1,13 +1,14 @@
 import { useState } from "react";
-import Box from "@mui/material/Box";
+import { listClasses } from "@mui/material/List";
+import ListItemIcon from "@mui/material/ListItemIcon";
+import MenuItem from "@mui/material/MenuItem";
 import Menu from "@mui/material/Menu";
+import Box from "@mui/material/Box";
 import Stack from "@mui/material/Stack";
 import Avatar from "@mui/material/Avatar";
 import Divider from "@mui/material/Divider";
-import MenuItem from "@mui/material/MenuItem";
 import Typography from "@mui/material/Typography";
 import ButtonBase from "@mui/material/ButtonBase";
-import ListItemIcon from "@mui/material/ListItemIcon";
 import IconifyIcon from "components/base/IconifyIcon";
 import ProfileImage from "assets/images/avatars/avatar1.png";
 
@@ -89,7 +90,7 @@ const ProfileMenu = () => {
         onClick={handleProfileMenuClose}
         sx={{
           mt: 1.5,
-          "& .MuiList-root": {
+          [`& .${listClasses.root}`]: {
             p: 0,
             width: 230,
           },
@@ -109,7 +110,7 @@ const ProfileMenu = () => {
               </Typography>
               <Typography
                 variant="caption"
-                color="text.secondary"
+                color="neutral.darker"
                 fontWeight={400}
               >
                 jason@example.com
@@ -131,7 +132,7 @@ const ProfileMenu = () => {
                 <ListItemIcon
                   sx={{
                     mr: 1,
-                    color: "text.secondary",
+                    color: "neutral.darker",
                     fontSize: "h5.fontSize",
                   }}
                 >
@@ -139,7 +140,7 @@ const ProfileMenu = () => {
                 </ListItemIcon>
                 <Typography
                   variant="body2"
-                  color="text.secondary"
+                  color="neutral.darker"
                   fontWeight={500}
                 >
                   {item.title}

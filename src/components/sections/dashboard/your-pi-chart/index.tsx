@@ -9,6 +9,7 @@ import Typography from "@mui/material/Typography";
 import ButtonBase from "@mui/material/ButtonBase";
 import FormControl from "@mui/material/FormControl";
 import Select, { SelectChangeEvent } from "@mui/material/Select";
+import { inputBaseClasses } from "@mui/material/InputBase";
 import EChartsReactCore from "echarts-for-react/lib/core";
 import { PiChartDataProps } from "data/piChartData";
 import { PiChartData } from "data/piChartData";
@@ -70,7 +71,7 @@ const YourPiChart = () => {
           variant="filled"
           sx={{
             minWidth: 110,
-            "& .MuiInputBase-root": {
+            [`& .${inputBaseClasses.root}`]: {
               "&:focus-within": {
                 borderColor: "transparent !important",
                 boxShadow: "none",

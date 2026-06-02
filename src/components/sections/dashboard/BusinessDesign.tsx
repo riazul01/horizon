@@ -5,7 +5,7 @@ import Avatar from "@mui/material/Avatar";
 import Button from "@mui/material/Button";
 import Typography from "@mui/material/Typography";
 import ButtonBase from "@mui/material/ButtonBase";
-import AvatarGroup from "@mui/material/AvatarGroup";
+import AvatarGroup, { avatarGroupClasses } from "@mui/material/AvatarGroup";
 import IconifyIcon from "components/base/IconifyIcon";
 import Avatar1 from "assets/images/avatars/avatar1.png";
 import Avatar2 from "assets/images/avatars/avatar2.png";
@@ -112,7 +112,9 @@ const BusinessDesign = () => {
                 </Typography>
               )}
               total={22}
-              sx={{ "& .MuiAvatarGroup-avatar": { height: 30, width: 30 } }}
+              sx={{
+                [`& .${avatarGroupClasses.avatar}`]: { height: 30, width: 30 },
+              }}
             >
               {avatars.map((avatar: string, index) => (
                 <Avatar

@@ -4,7 +4,9 @@ import { DateCalendar } from "@mui/x-date-pickers/DateCalendar";
 import { AdapterDayjs } from "@mui/x-date-pickers/AdapterDayjs";
 import { PickersCalendarHeaderProps } from "@mui/x-date-pickers";
 import { LocalizationProvider } from "@mui/x-date-pickers/LocalizationProvider";
-import Select, { SelectChangeEvent } from "@mui/material/Select";
+import Select, { SelectChangeEvent, selectClasses } from "@mui/material/Select";
+import { inputBaseClasses } from "@mui/material/InputBase";
+import { boxClasses } from "@mui/material/Box";
 import Stack from "@mui/material/Stack";
 import Paper from "@mui/material/Paper";
 import MenuItem from "@mui/material/MenuItem";
@@ -54,7 +56,7 @@ const CalendarHeader = ({
       <FormControl
         variant="filled"
         sx={{
-          "& .MuiInputBase-root": {
+          [`& .${inputBaseClasses.root}`]: {
             "&:focus-within": {
               borderColor: "transparent !important",
               boxShadow: "none",
@@ -72,13 +74,13 @@ const CalendarHeader = ({
             />
           )}
           sx={(theme) => ({
-            "&.MuiInputBase-root": {
+            [`& .${inputBaseClasses.root}`]: {
               bgcolor: `${theme.palette.neutral.light} !important`,
-              "& .MuiBox-root": {
+              [`& .${boxClasses.root}`]: {
                 color: "primary.main",
               },
             },
-            "& .MuiSelect-select": {
+            [`& .${selectClasses.select}`]: {
               color: `${theme.palette.primary.main} !important`,
             },
           })}
@@ -94,7 +96,7 @@ const CalendarHeader = ({
       <FormControl
         variant="filled"
         sx={{
-          "& .MuiInputBase-root": {
+          [`& .${inputBaseClasses.root}`]: {
             bgcolor: "transparent !important",
             "&:focus-within": {
               borderColor: "transparent !important",
@@ -107,7 +109,7 @@ const CalendarHeader = ({
           value={currentMonth.year()}
           onChange={handleYearChange}
           sx={(theme) => ({
-            "& .MuiSelect-select": {
+            [`& .${selectClasses.select}`]: {
               color: `${theme.palette.text.primary} !important`,
             },
           })}

@@ -8,7 +8,7 @@ import CardMedia from "@mui/material/CardMedia";
 import Typography from "@mui/material/Typography";
 import IconButton from "@mui/material/IconButton";
 import CardContent from "@mui/material/CardContent";
-import AvatarGroup from "@mui/material/AvatarGroup";
+import AvatarGroup, { avatarGroupClasses } from "@mui/material/AvatarGroup";
 import IconifyIcon from "components/base/IconifyIcon";
 import { NFTProps } from "data/trendingData";
 
@@ -74,7 +74,9 @@ const NFTCard = ({ data }: NFTCardProps) => {
               </Typography>
             )}
             total={data.totalMembers}
-            sx={{ "& .MuiAvatarGroup-avatar": { height: 28, width: 28 } }}
+            sx={{
+              [`& .${avatarGroupClasses.avatar}`]: { height: 28, width: 28 },
+            }}
           >
             {data.avatars.map((avatar: string, index) => (
               <Avatar

@@ -1,11 +1,12 @@
 import { useState } from "react";
-import Box from "@mui/material/Box";
-import Menu from "@mui/material/Menu";
-import MenuItem from "@mui/material/MenuItem";
-import Typography from "@mui/material/Typography";
-import IconButton from "@mui/material/IconButton";
+import { listClasses } from "@mui/material/List";
 import ListItemText from "@mui/material/ListItemText";
 import ListItemIcon from "@mui/material/ListItemIcon";
+import MenuItem from "@mui/material/MenuItem";
+import Box from "@mui/material/Box";
+import Menu from "@mui/material/Menu";
+import Typography from "@mui/material/Typography";
+import IconButton from "@mui/material/IconButton";
 import IconifyIcon from "components/base/IconifyIcon";
 
 interface Action {
@@ -65,7 +66,7 @@ const ActionMenu = () => {
         onClick={handleActionMenuClose}
         sx={{
           mt: 0.5,
-          "& .MuiList-root": {
+          [`& .${listClasses.root}`]: {
             width: 140,
           },
         }}

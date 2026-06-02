@@ -2,7 +2,9 @@ import Stack from "@mui/material/Stack";
 import Checkbox from "@mui/material/Checkbox";
 import FormGroup from "@mui/material/FormGroup";
 import IconButton from "@mui/material/IconButton";
-import FormControlLabel from "@mui/material/FormControlLabel";
+import FormControlLabel, {
+  formControlLabelClasses,
+} from "@mui/material/FormControlLabel";
 import IconifyIcon from "components/base/IconifyIcon";
 import { TaskProps } from "data/tasksData";
 
@@ -25,7 +27,7 @@ const Task = ({ data, tasks, setTasks }: TaskItemProps) => {
       <FormGroup>
         <FormControlLabel
           sx={{
-            "& .MuiFormControlLabel-label": {
+            [`& .${formControlLabelClasses.label}`]: {
               ml: 1,
               mt: 0.05,
               color: !data.checked ? "text.secondary" : null,

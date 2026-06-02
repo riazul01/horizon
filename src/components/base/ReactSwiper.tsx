@@ -1,10 +1,10 @@
-import { forwardRef } from 'react';
-import { Box, BoxProps } from '@mui/material';
-import { Swiper, SwiperProps } from 'swiper/react';
-import { Swiper as SwiperClass } from 'swiper/types';
-import { Navigation, Pagination, Scrollbar, A11y } from 'swiper/modules';
-import 'swiper/css/navigation';
-import 'swiper/css';
+import { forwardRef } from "react";
+import { Box, BoxProps } from "@mui/material";
+import { Swiper, SwiperProps } from "swiper/react";
+import { Swiper as SwiperClass } from "swiper/types";
+import { Navigation, Pagination, Scrollbar, A11y } from "swiper/modules";
+import "swiper/css/navigation";
+import "swiper/css";
 
 export interface ReactSwiperProps extends BoxProps {
   slidesPerView: number;

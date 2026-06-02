@@ -1,13 +1,15 @@
-import { useState } from 'react';
-import { tasksData } from 'data/tasksData';
-import Box from '@mui/material/Box';
-import Paper from '@mui/material/Paper';
-import Stack from '@mui/material/Stack';
-import Checkbox from '@mui/material/Checkbox';
-import FormGroup from '@mui/material/FormGroup';
-import FormControlLabel from '@mui/material/FormControlLabel';
-import ActionMenu from './ActionMenu';
-import Task from './Task';
+import { useState } from "react";
+import { tasksData } from "data/tasksData";
+import Box from "@mui/material/Box";
+import Paper from "@mui/material/Paper";
+import Stack from "@mui/material/Stack";
+import Checkbox from "@mui/material/Checkbox";
+import FormGroup from "@mui/material/FormGroup";
+import FormControlLabel, {
+  formControlLabelClasses,
+} from "@mui/material/FormControlLabel";
+import ActionMenu from "./ActionMenu";
+import Task from "./Task";
 
 const Tasks = () => {
   const [tasks, setTasks] = useState(tasksData);
@@ -34,7 +36,7 @@ const Tasks = () => {
         <FormGroup>
           <FormControlLabel
             sx={(theme) => ({
-              '& .MuiFormControlLabel-label': {
+              [`& .${formControlLabelClasses.label}`]: {
                 ml: 1,
                 mt: 0.15,
                 fontSize: theme.typography.h6.fontSize,
@@ -42,7 +44,10 @@ const Tasks = () => {
               },
             })}
             control={
-              <Checkbox onClick={handleAllToggle} checked={tasks.some((item) => item.checked)} />
+              <Checkbox
+                onClick={handleAllToggle}
+                checked={tasks.some((item) => item.checked)}
+              />
             }
             label="Tasks"
           />

@@ -1,5 +1,9 @@
 import type { Theme, Components } from "@mui/material/styles";
-import { dayCalendarClasses, pickersDayClasses, pickersSlideTransitionClasses } from "@mui/x-date-pickers";
+import {
+  dayCalendarClasses,
+  pickersDayClasses,
+  pickersSlideTransitionClasses,
+} from "@mui/x-date-pickers";
 
 const DateCalendar: Components<Omit<Theme, "components">>["MuiDateCalendar"] = {
   styleOverrides: {

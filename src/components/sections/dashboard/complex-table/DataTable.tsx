@@ -1,35 +1,48 @@
-import { useEffect } from 'react';
-import Stack from '@mui/material/Stack';
-import Typography from '@mui/material/Typography';
-import LinearProgress from '@mui/material/LinearProgress';
-import { DataGrid, GridColDef, useGridApiRef } from '@mui/x-data-grid';
-import DataGridFooter from 'components/common/DataGridFooter';
-import IconifyIcon from 'components/base/IconifyIcon';
-import { rows } from 'data/complexTableData';
-import ActionMenu from './ActionMenu';
+import { useEffect } from "react";
+import Stack from "@mui/material/Stack";
+import Typography from "@mui/material/Typography";
+import LinearProgress, {
+  linearProgressClasses,
+} from "@mui/material/LinearProgress";
+import { DataGrid, GridColDef, useGridApiRef } from "@mui/x-data-grid";
+import DataGridFooter from "components/common/DataGridFooter";
+import IconifyIcon from "components/base/IconifyIcon";
+import { rows } from "data/complexTableData";
+import ActionMenu from "./ActionMenu";
 
 const columns: GridColDef<(typeof rows)[number]>[] = [
   {
-    field: '__check__',
-    headerName: '',
+    field: "__check__",
+    headerName: "",
     width: 52,
     sortable: false,
     disableColumnMenu: true,
   },
   {
-    field: 'id',
-    headerName: 'ID',
+    field: "id",
+    headerName: "ID",
     editable: false,
-    align: 'left',
+    align: "left",
     flex: 2,
     minWidth: 130,
     renderHeader: () => (
-      <Typography variant="body2" color="text.secondary" fontWeight={500} ml={1}>
+      <Typography
+        variant="body2"
+        color="text.secondary"
+        fontWeight={500}
+        ml={1}
+      >
         ID
       </Typography>
     ),
     renderCell: (params) => (
-      <Stack ml={1} height={1} direction="column" alignSelf="center" justifyContent="center">
+      <Stack
+        ml={1}
+        height={1}
+        direction="column"
+        alignSelf="center"
+        justifyContent="center"
+      >
         <Typography variant="body2" fontWeight={600}>
           {params.value}
         </Typography>
@@ -37,34 +50,34 @@ const columns: GridColDef<(typeof rows)[number]>[] = [
     ),
   },
   {
-    field: 'name',
-    headerName: 'NAME',
+    field: "name",
+    headerName: "NAME",
     editable: false,
-    align: 'left',
+    align: "left",
     flex: 2,
     minWidth: 190,
   },
   {
-    field: 'status',
-    headerName: 'STATUS',
-    headerAlign: 'left',
+    field: "status",
+    headerName: "STATUS",
+    headerAlign: "left",
     editable: false,
     flex: 1,
     minWidth: 160,
     renderCell: (params) => {
       const status = params.value.toLowerCase();
-      let color = '';
-      let icon = '';
+      let color = "";
+      let icon = "";
 
-      if (status === 'approved') {
-        color = 'success.main';
-        icon = 'ic:baseline-check-circle';
-      } else if (status === 'error') {
-        color = 'warning.main';
-        icon = 'ic:baseline-error';
-      } else if (status === 'disable') {
-        color = 'error.main';
-        icon = 'ic:baseline-cancel';
+      if (status === "approved") {
+        color = "success.main";
+        icon = "ic:baseline-check-circle";
+      } else if (status === "error") {
+        color = "warning.main";
+        icon = "ic:baseline-error";
+      } else if (status === "disable") {
+        color = "error.main";
+        icon = "ic:baseline-cancel";
       }
 
       return (
@@ -78,18 +91,18 @@ const columns: GridColDef<(typeof rows)[number]>[] = [
     },
   },
   {
-    field: 'date',
-    headerName: 'DATE',
+    field: "date",
+    headerName: "DATE",
     editable: false,
-    align: 'left',
+    align: "left",
     flex: 2,
     minWidth: 150,
   },
   {
-    field: 'progress',
-    headerName: 'PROGRESS',
+    field: "progress",
+    headerName: "PROGRESS",
     editable: false,
-    align: 'left',
+    align: "left",
     flex: 2,
     minWidth: 220,
     renderCell: (params) => {
@@ -105,8 +118,8 @@ const columns: GridColDef<(typeof rows)[number]>[] = [
               width: 1,
               height: 6,
               borderRadius: 10,
-              bgcolor: 'neutral.light',
-              '& .MuiLinearProgress-bar': {
+              bgcolor: "neutral.light",
+              [`& .${linearProgressClasses.bar}`]: {
                 borderRadius: 10,
               },
             }}
@@ -116,26 +129,26 @@ const columns: GridColDef<(typeof rows)[number]>[] = [
     },
   },
   {
-    field: 'quantity',
-    headerName: 'QUANTITY',
+    field: "quantity",
+    headerName: "QUANTITY",
     editable: false,
-    align: 'left',
+    align: "left",
     flex: 2,
     minWidth: 100,
   },
   {
-    field: 'balance',
-    headerName: 'BALANCE',
-    headerAlign: 'right',
-    align: 'right',
+    field: "balance",
+    headerName: "BALANCE",
+    headerAlign: "right",
+    align: "right",
     editable: false,
     flex: 1,
     minWidth: 100,
   },
   {
-    field: 'action',
-    headerAlign: 'right',
-    align: 'right',
+    field: "action",
+    headerAlign: "right",
+    align: "right",
     editable: false,
     sortable: false,
     flex: 1,
@@ -153,7 +166,9 @@ const DataTable = ({ searchText }: TaskOverviewTableProps) => {
   const apiRef = useGridApiRef();
 
   useEffect(() => {
-    apiRef.current?.setQuickFilterValues(searchText.split(/\b\W+\b/).filter((word) => word !== ''));
+    apiRef.current?.setQuickFilterValues(
+      searchText.split(/\b\W+\b/).filter((word) => word !== ""),
+    );
   }, [searchText, apiRef]);
 
   return (
