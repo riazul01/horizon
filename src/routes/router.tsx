@@ -2,6 +2,8 @@ import { Suspense, lazy } from "react";
 import { Outlet, createBrowserRouter } from "react-router";
 import paths, { rootPaths } from "./paths";
 
+import Splash from "components/loader/Splash";
+import PageLoader from "components/loader/PageLoader";
 import Signin from "pages/authentication/Signin";
 import Signup from "pages/authentication/Signup";
 import Error404 from "pages/Error404";
@@ -15,7 +17,7 @@ const router = createBrowserRouter(
   [
     {
       element: (
-        <Suspense fallback={<h1>Loading...</h1>}>
+        <Suspense fallback={<Splash />}>
           <App />
         </Suspense>
       ),
@@ -24,7 +26,7 @@ const router = createBrowserRouter(
           path: rootPaths.root,
           element: (
             <MainLayout>
-              <Suspense fallback={<h1>Loading...</h1>}>
+              <Suspense fallback={<PageLoader />}>
                 <Outlet />
               </Suspense>
             </MainLayout>
