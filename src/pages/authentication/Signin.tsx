@@ -124,6 +124,7 @@ const Signin = () => {
                     }}
                   >
                     <IconButton
+                      size="small"
                       aria-label="toggle password visibility"
                       onClick={() => setShowPassword(!showPassword)}
                       sx={{ border: "none", bgcolor: "transparent !important" }}

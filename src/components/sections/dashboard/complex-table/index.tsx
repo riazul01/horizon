@@ -38,12 +38,14 @@ const ComplexTable = () => {
             width: 1,
             maxWidth: { xs: 300, sm: 220 },
           }}
-          InputProps={{
-            endAdornment: (
-              <InputAdornment position="end">
-                <IconifyIcon icon="eva:search-fill" />
-              </InputAdornment>
-            ),
+          slotProps={{
+            input: {
+              endAdornment: (
+                <InputAdornment position="end">
+                  <IconifyIcon icon="eva:search-fill" />
+                </InputAdornment>
+              ),
+            },
           }}
         />
       </Stack>

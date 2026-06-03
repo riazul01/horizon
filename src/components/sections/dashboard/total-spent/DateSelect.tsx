@@ -1,6 +1,12 @@
 import { AdapterDayjs } from "@mui/x-date-pickers/AdapterDayjs";
+import {
+  pickersInputBaseClasses,
+  pickersOutlinedInputClasses,
+  pickersSectionListClasses,
+} from "@mui/x-date-pickers";
 import { LocalizationProvider } from "@mui/x-date-pickers/LocalizationProvider";
 import { DatePicker } from "@mui/x-date-pickers/DatePicker";
+import { iconButtonClasses } from "@mui/material";
 import dayjs from "dayjs";
 
 const DateSelect = () => {
@@ -13,7 +19,7 @@ const DateSelect = () => {
         sx={(theme) => ({
           boxShadow: 0,
           flexShrink: 0,
-          "& .MuiPickersInputBase-root": {
+          [`& .${pickersInputBaseClasses.root}`]: {
             px: 1,
             color: "neutral.darker",
             background: `${theme.palette.neutral.light} !important`,
@@ -24,24 +30,24 @@ const DateSelect = () => {
               minWidth: 60,
             },
           },
-          "& .MuiPickersOutlinedInput-root": {
-            "& .MuiPickersOutlinedInput-notchedOutline": {
+          [`& .${pickersOutlinedInputClasses.root}`]: {
+            [`& .${pickersOutlinedInputClasses.notchedOutline}`]: {
               borderWidth: 0,
             },
-            "&:hover .MuiPickersOutlinedInput-notchedOutline": {
+            [`&:hover .${pickersOutlinedInputClasses.notchedOutline}`]: {
               borderWidth: 0,
             },
-            "&.Mui-focused .MuiPickersOutlinedInput-notchedOutline": {
+            [`&.Mui-focused .${pickersOutlinedInputClasses.notchedOutline}`]: {
               borderWidth: 0,
             },
           },
-          "& .MuiPickersSectionList-sectionContent": {
+          [`& .${pickersSectionListClasses.sectionContent}`]: {
             color: "neutral.darker",
             fontSize: "caption.fontSize",
             lineHeight: 2,
             fontWeight: 500,
           },
-          "& .MuiIconButton-edgeEnd": {
+          [`& .${iconButtonClasses.edgeEnd}`]: {
             color: "neutral.darker",
             background: "transparent !important",
             margin: 0,
